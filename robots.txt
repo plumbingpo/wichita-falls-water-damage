@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wichitafallsrestoration.com/sitemap.xml
